@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تسجيل بيانات عباقرة بطولة الجمهورية 2026</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="form-container">
+        <div class="form-header">
+            <h1>تسجيل بيانات عباقرة بطولة الجمهورية 2026</h1>
+            <h2>توب سوروبان للحساب الذهني</h2>
+            <div class="instructor-badge">
+                تحت إشراف المدربة <span class="instructor-name">منى البحيري</span>
+            </div>
+        </div>
+        <form id="registrationForm">
+            <div class="input-group">
+                <label for="studentName">إسم العبقري/ه</label>
+                <input type="text" id="studentName" required placeholder="أدخل اسم الطفل كاملاً">
+            </div>
+            <div class="input-group">
+                <label for="parentPhone">رقم موبايل ولي الامر</label>
+                <input type="tel" id="parentPhone" required placeholder="01xxxxxxxxx">
+            </div>
+            <div class="input-row">
+                <div class="input-group">
+    <label>تاريخ الميلاد</label>
+    <div class="date-inputs">
+        <input type="number" id="birthDay" required min="1" max="31" placeholder="اليوم">
+        <input type="number" id="birthMonth" required min="1" max="12" placeholder="الشهر">
+        <input type="number" id="birthYear" required min="2005" max="2023" placeholder="السنة">
+    </div>
+</div>
+                <div class="input-group">
+                    <label for="childAge">عمر الطفل طبقا لشهادة الميلاد</label>
+                    <input type="number" id="childAge" required min="3" max="18" placeholder="مثال: 9">
+                </div>
+            </div>
+            <div class="input-row">
+                <div class="input-group">
+                    <label>النوع</label>
+                    <div class="toggle-container">
+                        <input type="radio" id="genderMale" name="gender" value="ذكر" checked>
+                        <label for="genderMale" class="toggle-btn">ذكر</label>
+                        <input type="radio" id="genderFemale" name="gender" value="أنثى">
+                        <label for="genderFemale" class="toggle-btn">أنثى</label>
+                    </div>
+                </div>
+                <div class="input-group">
+                    <label>لغة الأرقام بالمسائل</label>
+                    <div class="toggle-container">
+                        <input type="radio" id="langArabic" name="language" value="حساب" checked>
+                        <label for="langArabic" class="toggle-btn">حساب</label>
+                        <input type="radio" id="langMath" name="language" value="math">
+                        <label for="langMath" class="toggle-btn">math</label>
+                    </div>
+                </div>
+            </div>
+            <div class="input-group">
+                <label for="coachName">إسم المدرب</label>
+                <input type="text" id="coachName" required placeholder="أدخل اسم المدرب المباشر">
+            </div>
+            <div class="input-group">
+    <label for="tshirtSize">مقاس التيشيرت <span class="note">(ورجاء متابعة تفاصيل المقاسات مع المدرب)</span></label>
+    <input type="text" id="tshirtSize" required placeholder="أدخل مقاس التيشيرت (مثال: M أو 28)">
+</div>
+            <div class="input-group">
+                <label>المستوى الحالي في الكورس</label>
+                <div class="grid-toggle">
+                    <input type="radio" id="lvlZero" name="courseLevel" value="level zero" checked>
+                    <label for="lvlZero">level zero</label>
+                    <input type="radio" id="lvl1A" name="courseLevel" value="level 1A">
+                    <label for="lvl1A">level 1A</label>
+                    <input type="radio" id="lvl1B" name="courseLevel" value="level 1B">
+                    <label for="lvl1B">level 1B</label>
+                    <input type="radio" id="lvl2" name="courseLevel" value="level 2">
+                    <label for="lvl2">level 2</label>
+                    <input type="radio" id="lvl3" name="courseLevel" value="level 3">
+                    <label for="lvl3">level 3</label>
+                    <input type="radio" id="lvl4" name="courseLevel" value="level 4">
+                    <label for="lvl4">level 4</label>
+                    <input type="radio" id="lvl5" name="courseLevel" value="level 5">
+                    <label for="lvl5">level 5</label>
+                    <input type="radio" id="lvl6" name="courseLevel" value="level 6">
+                    <label for="lvl6">level 6</label>
+                    <input type="radio" id="lvl7" name="courseLevel" value="level 7">
+                    <label for="lvl7">level 7</label>
+                </div>
+            </div>
+            <div class="input-group">
+                <label>قيمة الاشتراك</label>
+                <div class="vertical-toggle">
+                    <input type="radio" id="fee600" name="subscriptionFee" value="600" checked>
+                    <label for="fee600">600 جنيه</label>
+                    <input type="radio" id="fee550" name="subscriptionFee" value="550 خصم الاخوات والايتام">
+                    <label for="fee550">550 جنيه (خصم الاخوات والايتام)</label>
+                    <input type="radio" id="fee500" name="subscriptionFee" value="500 خصم الثلاث اخوات">
+                    <label for="fee500">500 جنيه (خصم الثلاث اخوات)</label>
+                </div>
+            </div>
+            <div class="input-group">
+                <label>حالة السداد</label>
+                <div class="vertical-toggle">
+                    <input type="radio" id="statusPaid" name="paymentStatus" value="تم سداد الاشتراك" checked>
+                    <label for="statusPaid">تم سداد الاشتراك</label>
+                    <input type="radio" id="statusPending" name="paymentStatus" value="ارغب في الاشتراك ولاكن جاري التواصل مع المدرب">
+                    <label for="statusPending">أرغب في الاشتراك ولكن جاري التواصل مع المدرب</label>
+                </div>
+            </div>
+            
+            <div class="instructor-image-container">
+    <p>تحت إشراف</p>
+    <img src="IMG-20260619-WA0003.jpg" alt="المدربة منى البحيري" class="instructor-img">
+</div>
+
+            
+            <button type="submit" class="submit-btn">إرسال البيانات وتأكيد التسجيل</button>
+        </form>
+    </div>
+    <script type="module" src="script.js"></script>
+</body>
+</html>
